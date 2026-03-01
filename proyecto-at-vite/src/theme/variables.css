@@ -1,0 +1,124 @@
+/* src/theme/variables.css - Versión FINAL corregida y optimizada */
+
+/* Variables base de Ionic */
+:root {
+  --ion-font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  --ion-font-size-base: 16px;
+  --ion-background-color: #f4f5f8;
+  --ion-text-color: #000000;
+  --ion-color-primary: #3880ff;
+  --ion-color-primary-contrast: #ffffff;
+  --ion-color-primary-shade: #3171e0;
+  --ion-color-primary-tint: #4c8dff;
+  --ion-color-light: #f4f5f8;
+  --ion-color-medium: #92949c;
+  --ion-color-dark: #222428;
+}
+
+/* Contenedor centrado principal (usalo en todas las páginas) */
+.contenedor-centrado {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 100%;
+  width: 90%;
+  max-width: 480px;
+  margin: 0 auto;
+  padding: 40px 0 60px;
+}
+
+/* Items - espacio mínimo obligatorio para label flotante */
+ion-item {
+  --background: #ffffff;
+  --border-radius: 12px;
+  --padding-start: 20px;
+  --padding-end: 20px;
+  --inner-padding-end: 20px;
+  --inner-min-height: 80px !important;
+  margin-bottom: 24px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+  border: none !important;
+}
+
+/* Label flotante - nunca se superpone */
+ion-label[floating] {
+  transform: translateY(0) scale(0.75) !important;
+  top: 20px !important;
+  left: 20px !important;
+  font-size: 14px !important;
+  color: var(--ion-color-medium);
+  transition: all 0.3s ease;
+  pointer-events: none;
+}
+
+/* Input enfocado o con valor */
+ion-item.input-focused ion-label[floating],
+ion-item.ion-focused ion-label[floating],
+ion-item.has-value ion-label[floating] {
+  top: 8px !important;
+  font-size: 12px !important;
+  color: var(--ion-color-primary);
+}
+
+/* Inputs - espacio interno para que el texto quede debajo del label */
+ion-input,
+ion-textarea {
+  --padding-top: 26px !important;
+  --padding-bottom: 12px !important;
+  font-size: 16px;
+  line-height: 1.6;
+  min-height: 50px;
+}
+
+/* Botones */
+ion-button {
+  --border-radius: 12px;
+  --padding-top: 14px;
+  --padding-bottom: 14px;
+  width: 100%;
+  height: 52px;
+  margin-top: 16px;
+  text-transform: none;
+  font-weight: 600;
+  font-size: 16px;
+}
+
+/* Contenido principal - padding superior extra para bajar todo */
+ion-content {
+  --background: var(--ion-background-color);
+  --padding-top: 40px !important;
+  --padding-bottom: 60px !important;
+  --padding-start: 20px !important;
+  --padding-end: 20px !important;
+}
+
+/* Altura completa de la app */
+html, body, #root, ion-app, ion-page {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+#root {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+/* Ajuste final para móviles pequeños */
+@media (max-width: 576px) {
+  ion-item {
+    --inner-min-height: 90px !important;
+  }
+
+  ion-label[floating] {
+    top: 24px !important;
+  }
+
+  .contenedor-centrado {
+    width: 95%;
+    max-width: none;
+    padding: 30px 0 50px;
+  }
+}

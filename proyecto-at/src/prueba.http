@@ -1,0 +1,12 @@
+### Prueba básica GET a una API pública
+GET https://jsonplaceholder.typicode.com/todos/1
+
+### Prueba POST con JSON (simulando crear algo en Proyecto AT)
+POST https://jsonplaceholder.typicode.com/posts
+Content-Type: application/json
+
+{
+  "title": "Primera prueba en Proyecto AT",
+  "body": "Estamos construyendo algo nunca antes visto",
+  "userId": 1
+}

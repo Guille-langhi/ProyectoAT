@@ -1,0 +1,54 @@
+# Dependencias instaladas
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnp.*
+.pnp.js
+
+# Archivos de entorno y claves secretas (¡nunca subir!)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+.env
+.env.local
+.env.*.local
+*.sqlite
+*.sqlite3
+*.db
+
+# Logs y temporales
+*.log
+*.log.*
+logs
+*.log.*
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Archivos de compilación y build
+dist/
+build/
+.vite/
+coverage/
+
+# Editor y sistema operativo
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+.DS_Store
+Thumbs.db
+
+# Archivos de base de datos local (por si usamos SQLite u otros)
+*.sqlite
+*.sqlite3
+*.db
+
+# Archivos temporales de desarrollo
+*.swp
+*.swo
+*~
